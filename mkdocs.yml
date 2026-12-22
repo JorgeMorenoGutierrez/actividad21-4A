@@ -1,0 +1,26 @@
+site_name: actividad21-4A
+site_url: https://JorgeMorenoGutierrez/actividad21-4A/
+use_directory_urls: true
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B: ejercicio-1B.md
+  - Ejercicio 2B: ejercicio-2B.md
+  - Ejercicio 3B: ejercicio-3B.md
+  - Ejercicio 4B: ejercicio-4B.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
