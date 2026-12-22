@@ -1,4 +1,4 @@
-# Ejercicio 3B: Publicar un sitio Jekyll en Amazon S3
+# Ejercicio 4B: Publicar un sitio Jekyll en Amazon S3
 
 Documentación de los pasos para construir un sitio con Jekyll y alojarlo como sitio web estático en un bucket de Amazon S3, este ejercicio lo tengo que hacer con un bucket ya que el amplify no funciona.
 
