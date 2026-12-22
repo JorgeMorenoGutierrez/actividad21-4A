@@ -38,7 +38,7 @@ ls _site/index.html _site/404.html
 Crea un bucket con un nombre único en la región de trabajo. El nombre debe seguir este formato:
 
 ```
-iaw-actividad21-3b-moreno-jorge
+iaw-actividad21-4b-moreno-jorge
 ```
 ![captura con el bucket ya creado](capt/capt15.png)
 ### 2.2 Desactivar el bloqueo de acceso público
@@ -70,7 +70,7 @@ En **Permisos → Política del bucket**, pega la siguiente política cambiando 
     "Effect": "Allow",
     "Principal": "*",
     "Action": "s3:GetObject",
-    "Resource": "arn:aws:s3:::iaw-actividad21-3b-moreno-jorge/*"
+    "Resource": "arn:aws:s3:::iaw-actividad21-4b-moreno-jorge/*"
   }]
 }
 ```
